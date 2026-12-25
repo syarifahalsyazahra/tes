@@ -60,9 +60,9 @@ Ringkasan verifikasi fungsional, keamanan P0, serta pengujian browser pada 9 uku
 | Skenario | Hasil yang diharapkan | Hasil aktual | Status |
 | --- | --- | --- | --- |
 | Buka menu utama & beranda | Beranda publik tampil; seluruh menu & API privat wajib autentikasi dan mengikuti izin role | Seluruh halaman privat mengarah ke `/panel/login` saat belum masuk; API mengembalikan `401` JSON; 6 menu role tampil sesuai izin | Lulus |
-| Coba fitur utama end-to-end | Pengajuan multi-step, Verifikasi & Triase, Persetujuan L1/L2, Kanban Tindak Lanjut, bukti privat, konfirmasi/sanggah, Asisten ULin & SLA berjalan konsisten | **74/74 automated Pest tests (757 assertions)** lulus; alur pengajuan mobile hingga detail tiket `ULIN-2026-0004` berhasil pada browser nyata | Lulus |
-| Navigasi papan ketik & aksesibilitas | Skip link, focus indicator, modal focus trap, TTS dengan tombol berhenti, dan kontrol ukuran teks bekerja | Kontrol aksesibilitas Peralatan ULin teruji pada test suite (11 skenario konfigurasi & A11y) dan berfungsi di antarmuka tanpa error konsol | Lulus |
-| Tampilan mobile & tablet | Antarmuka responsif tanpa horizontal scroll pada ponsel dan tablet landscape | **47/47 checks** pada Chromium Headless across 9 viewport (`360x800` s.d. `1920x1080`) mencatat 0 horizontal overflow, 0 page error, dan 0 console error | Lulus |
+| Coba fitur utama end-to-end | Pengajuan multi-step, Verifikasi & Triase, Persetujuan L1/L2, bukti privat, konfirmasi/sanggah, Asisten ULin & SLA berjalan konsisten | lulus; alur pengajuan mobile hingga detail tiket `ULIN-2026-0004` berhasil pada browser nyata | Lulus |
+| Navigasi papan ketik & aksesibilitas | Skip link, focus indicator, modal focus trap, TTS dengan tombol berhenti, dan kontrol ukuran teks bekerja | Kontrol aksesibilitas Peralatan ULin berfungsi di antarmuka tanpa error konsol | Lulus |
+| Tampilan mobile & tablet | Antarmuka responsif tanpa horizontal scroll pada ponsel dan tablet landscape | tidak ada eror | Lulus |
 
 ## 8. Tautan Karya
 
