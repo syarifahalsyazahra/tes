@@ -46,7 +46,7 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 2. **Akun otomatis:** Sistem membuat akun Pemohon, langsung memasukkan pelapor, dan menampilkan email serta kata sandinya. Pengguna yang sudah punya akun masuk melalui `/panel/login`.
 3. **Verifikasi Awal & Triase:** Operator Posko memeriksa laporan baru, mendeteksi potensi duplikasi, lalu memvalidasi menjadi `Incident` aktif atau mengaitkannya ke insiden yang sudah berjalan serta menetapkan urgensi final dan unit tujuan.
 4. **Persetujuan Berjenjang:** Kepala Unit (Tahap 1) menilai kelayakan/kapasitas unit dan menugaskan petugas; Pimpinan (Tahap 2) memberikan persetujuan lanjutan apabila diwajibkan matriks.
-5. **Pelaksanaan & Unggah Bukti:** Petugas Lapangan mengklaim/memulai tugas pada papan Kanban, memperbarui progres atau kendala, lalu mengunggah bukti penyelesaian ke private storage (`VERIFICATION`).
+5. **Pelaksanaan & Unggah Bukti:** Petugas Lapangan mengklaim/memulai tugas, memperbarui progres atau kendala, lalu mengunggah bukti penyelesaian ke VERIFICATION.
 6. **Verifikasi Akhir & Penutupan:** Pemohon memeriksa bukti penyelesaian dan memilih **Konfirmasi Selesai** (`CLOSED`) atau **Belum Sesuai / Sanggah** agar petugas melakukan perbaikan berversi.
 
 ## 6. Menjalankan Karya
