@@ -69,13 +69,9 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 - **Video demo (maksimal 3 menit):** [Isi tautan video demo maksimal 3 menit]
 - **Dokumen ringkasan PDF (3 sampai 5 halaman):** [Isi tautan atau nama berkas PDF ringkasan]
 
-Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
-
 ## 9. Akun Demonstrasi untuk Juri
 
 ULin menerapkan autentikasi berbasis peran penuh untuk enam profil pengguna (**Pemohon**, **Operator Posko**, **Kepala Unit (Tahap 1)**, **Pimpinan (Tahap 2)**, **Petugas Lapangan**, dan **Admin Sistem**) yang diisolasi ke mode demo melalui konfigurasi `ULIN_DEMO_MODE` (`ULIN_DEMO_MODE=false` pada production).
-
-**Sesuai kebijakan keamanan dan ketentuan lomba, kredensial akun demonstrasi dikirimkan melalui kanal pengumpulan resmi atau jalur privat panitia, bukan dicantumkan di README publik ini.**
 
 ## 10. Tim Pengembang
 
