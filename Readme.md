@@ -82,14 +82,6 @@ ULin menerapkan autentikasi berbasis peran penuh untuk enam profil pengguna (**P
 
 ## 11. Lisensi dan Atribusi
 
-- **Lisensi Proyek:** Perangkat lunak ini menggunakan dasar framework berlisensi [MIT License](https://opensource.org/licenses/MIT) sesuai `composer.json`.
-- **Atribusi Library & Sumber Pihak Ketiga:**
-  - [Laravel Framework](https://laravel.com/) (`laravel/framework`, MIT) & [Pest PHP](https://pestphp.com/) (`pestphp/pest`, MIT)
-  - [Tailwind CSS](https://tailwindcss.com/) (`^4.0.0`, MIT) & [Vite](https://vite.dev/) (`^8.0.0`, MIT)
-  - [Leaflet](https://leafletjs.com/) (`^1.9.4`, BSD-2-Clause) & data peta dari kontributor [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL)
-  - [Font Awesome Free](https://fontawesome.com/) (`^7.3.1`, ikon CC BY 4.0 / font SIL OFL 1.1 / kode MIT)
-  - Tipografi **Plus Jakarta Sans** dan **DM Serif Display** (SIL Open Font License 1.1)
-  - Aset avatar Live2D **Sari** yang tersedia pada direktori aset lokal aplikasi.
 
 ---
 
