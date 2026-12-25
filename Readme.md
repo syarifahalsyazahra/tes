@@ -59,10 +59,10 @@ Ringkasan verifikasi fungsional, keamanan P0, serta pengujian browser pada 9 uku
 
 | Skenario | Hasil yang diharapkan | Hasil aktual | Status |
 | --- | --- | --- | --- |
-| Buka menu utama & beranda | Beranda publik tampil; seluruh menu & API privat wajib autentikasi dan mengikuti izin role | Seluruh halaman privat mengarah ke `/panel/login` saat belum masuk; API mengembalikan `401` JSON; 6 menu role tampil sesuai izin | Lulus |
+| Buka menu utama & beranda | Beranda publik tampil; seluruh menu & API privat wajib autentikasi dan mengikuti izin role |Semua halaman menu terbuka tanpa error | Lulus |
 | Coba fitur utama end-to-end | Pengajuan multi-step, Verifikasi & Triase, Persetujuan L1/L2, bukti privat, konfirmasi/sanggah, Asisten ULin & SLA berjalan konsisten | lulus; alur pengajuan mobile hingga detail tiket `ULIN-2026-0004` berhasil pada browser nyata | Lulus |
 | Navigasi papan ketik & aksesibilitas | Skip link, focus indicator, modal focus trap, TTS dengan tombol berhenti, dan kontrol ukuran teks bekerja | Kontrol aksesibilitas Peralatan ULin berfungsi di antarmuka tanpa error konsol | Lulus |
-| Tampilan mobile & tablet | Antarmuka responsif tanpa horizontal scroll pada ponsel dan tablet landscape | tidak ada eror | Lulus |
+| Tampilan mobile & tablet | Antarmuka responsif tanpa horizontal scroll pada ponsel dan tablet landscape | Tampilan menyesuaikan layar dan tombol mudah ditekan | Lulus |
 
 ## 8. Tautan Karya
 
