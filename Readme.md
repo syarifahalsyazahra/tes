@@ -22,7 +22,7 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 - **B. Organizational Management & Governance:** pengajuan layanan, persetujuan, dan pemantauan administrasi organisasi.
 - **C. Collaborative Digital Enterprise Platform:** manajemen proyek, kolaborasi, pembagian tugas, dan ringkasan aktivitas.
 
-**Kategori terpilih:** **B. Organizational Management & Governance** — ULin secara langsung menangani siklus pengajuan layanan darurat oleh pemohon, verifikasi dan triase kejadian oleh Operator Posko, persetujuan berjenjang (Kepala Unit L1 dan Pimpinan L2) berdasarkan matriks kewenangan yang dapat dikonfigurasi, penugasan petugas lapangan lintas unit, pemantauan batas waktu layanan (SLA) otomatis, hingga jejak audit (*audit trail*) menyeluruh di lingkungan organisasi/institusi.
+**Kategori terpilih:** **B. Organizational Management & Governance** 
 
 ## 3. Fitur Utama
 
