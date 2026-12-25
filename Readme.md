@@ -55,8 +55,6 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 
 ## 7. Pengujian Fungsional
 
-Ringkasan verifikasi fungsional, keamanan P0, serta pengujian browser pada 9 ukuran viewport (`360px` s.d. `1920px`)—detail lengkap tercatat di [docs/testing-report.md](docs/testing-report.md):
-
 | Skenario | Hasil yang diharapkan | Hasil aktual | Status |
 | --- | --- | --- | --- |
 | Buka menu utama & beranda | Beranda publik tampil; seluruh menu & API privat wajib autentikasi dan mengikuti izin role |Semua halaman menu terbuka tanpa error | Lulus |
