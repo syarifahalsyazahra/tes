@@ -49,8 +49,6 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 5. **Pelaksanaan & Unggah Bukti (`/panel/tindak-lanjut`):** Petugas Lapangan mengklaim/memulai tugas pada papan Kanban, memperbarui progres atau kendala, lalu mengunggah bukti penyelesaian ke private storage (`VERIFICATION`).
 6. **Verifikasi Akhir & Penutupan (`/panel/pelacakan/{code}`):** Pemohon memeriksa bukti penyelesaian dan memilih **Konfirmasi Selesai** (`CLOSED`) atau **Belum Sesuai / Sanggah** agar petugas melakukan perbaikan berversi.
 
-Dokumentasi teknis lebih rinci tersedia pada [docs/business-workflow.md](docs/business-workflow.md), [docs/role-permissions.md](docs/role-permissions.md), [docs/database-design.md](docs/database-design.md), dan [docs/shared-hosting-notes.md](docs/shared-hosting-notes.md).
-
 ## 6. Menjalankan Karya
 
 **Demo online:** buka https://ulin.b4its.cloud, klik **Laporkan** untuk melapor tanpa login, atau **Masuk** lalu gunakan **Isi akun demo**.
