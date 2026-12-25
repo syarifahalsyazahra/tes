@@ -22,21 +22,16 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 - **B. Organizational Management & Governance:** pengajuan layanan, persetujuan, dan pemantauan administrasi organisasi.
 - **C. Collaborative Digital Enterprise Platform:** manajemen proyek, kolaborasi, pembagian tugas, dan ringkasan aktivitas.
 
-**Kategori terpilih:** **B. Organizational Management & Governance** 
+**Kategori terpilih:** **B. Organizational Management & Governance** — ULin secara langsung menangani siklus pengajuan layanan darurat oleh pemohon, verifikasi dan triase kejadian oleh Operator Posko, persetujuan berjenjang (Kepala Unit L1 dan Pimpinan L2) berdasarkan matriks kewenangan yang dapat dikonfigurasi, penugasan petugas lapangan lintas unit, pemantauan batas waktu layanan (SLA) otomatis, hingga jejak audit (*audit trail*) menyeluruh di lingkungan organisasi/institusi.
 
 ## 3. Fitur Utama
 
 | No. | Fitur | Peran pengguna | Keterangan |
-| --- | --- | --- | --- |
-| 1 | Navigasi berbasis peran & Dashboard | Seluruh peran | Sidebar ekspreso (*Warm Institutional Command Center*) yang dikelompokkan per kebutuhan peran serta dashboard KPI dari database aktual |
-| 2 | Pengajuan multi-step & simpan draf | Pemohon, Kepala Unit, Petugas | Formulir 3 langkah (pilih insiden aktif/lapor kejadian baru, form dinamis per kategori & peta lokasi, ringkasan & lampiran) dengan draf tersimpan di database |
-| 3 | Ruang kerja Verifikasi & Triase | Operator Posko | Verifikasi awal laporan kejadian (buat insiden baru, tautkan ke insiden aktif guna cegah duplikasi, minta kelengkapan info, atau nyatakan tidak valid), tetapkan urgensi final, dan routing unit |
-| 4 | Persetujuan berjenjang & penugasan | Kepala Unit, Pimpinan, Operator Posko | Matriks persetujuan L1/L2 dinamis per kategori, urgensi, dan unit; aksi Setujui, Minta Revisi (mempertahankan riwayat lama), atau Tolak wajib alasan; serta penugasan petugas unit |
-| 5 | Papan Kanban Tindak Lanjut & bukti | Petugas Lapangan | Kanban 5 kolom (*Menunggu Penugasan, Siap Dikerjakan, Sedang Dikerjakan, Menunggu Konfirmasi, Perlu Perbaikan*) dengan klaim atomik, laporan kendala, ajuan pengalihan unit, dan unggah bukti berversi |
-| 6 | Pelacakan 7 tahap & konfirmasi akhir | Pemohon & pihak berwenang | Pelacakan progres real-time, komunikasi tiket, pratinjau lampiran/bukti privat terotorisasi, serta konfirmasi selesai atau sanggahan hasil oleh pemohon |
-| 7 | Peta Respons interaktif | Seluruh peran sesuai cakupan | Peta Leaflet/OpenStreetMap yang membedakan titik insiden dan permohonan dengan filter insiden, urgensi, status, unit, dan mode layar penuh |
-| 8 | Laporan, Audit Trail, Notifikasi & SLA | Seluruh peran sesuai izin | Laporan terfilter & ekspor CSV aman, log audit lengkap, riwayat notifikasi + polling hemat daya, dan penjadwal SLA otomatis (`ulin:process-sla`) |
-| 9 | Peralatan ULin: Asisten, Avatar Sari & Aksesibilitas | Seluruh pengguna | Asisten ULin terhubung ke API backend untuk status tiket aktual (terotorisasi), Avatar Sari (Live2D), TTS dengan tombol berhenti, pembesaran teks, kontras, dan navigasi keyboard |
+|---|---|---|---|
+| 1 | Navigasi ke fitur utama | Semua peran | Menu dan dashboard sesuai peran |
+| 2 | Pencarian atau penyaringan data | Sesuai izin peran | Filter peta dan laporan berdasarkan insiden, urgensi, status, dan unit |
+| 3 | Pengajuan dan persetujuan berjenjang | Pemohon, Operator Posko, Kepala Unit, Pimpinan | Laporan diajukan, diverifikasi, lalu disetujui, direvisi, atau ditolak |
+| 4 | Laporkan tanpa login | Masyarakat | Warga melapor dari halaman depan dan akun Pemohon dibuat otomatis |
 
 ## 4. Teknologi yang Digunakan
 
@@ -47,8 +42,8 @@ ULIN dirancang sebagai sistem koordinasi pengelolaan laporan. Alurnya meliputi v
 
 ## 5. Alur Pengguna
 
-1. **Masuk Sistem:** Pengguna masuk melalui `/panel/login` menggunakan autentikasi Laravel berbasis sesi dengan proteksi *rate limiting* dan pemeriksaan status aktif pengguna.
-2. **Pengajuan Layanan (`/panel/pengajuan`):** Pemohon memilih keterkaitan dengan insiden aktif atau melaporkan kejadian baru (status `PENDING_VERIFICATION`), mengisi kebutuhan layanan dan lokasi (manual atau pin peta), mengunggah lampiran pendukung, meninjau ringkasan, lalu mengirim (atau menyimpan draf).
+1. **Lapor tanpa login (halaman depan, tombol Laporkan):** Warga mengisi nama, memilih insiden aktif atau melaporkan kejadian baru, melengkapi data, lokasi di peta, dan lampiran, meninjau pratinjau, lalu mengirim.
+2. **Akun otomatis:** Sistem membuat akun Pemohon, langsung memasukkan pelapor, dan menampilkan email serta kata sandinya. Pengguna yang sudah punya akun masuk melalui `/panel/login`.
 3. **Verifikasi Awal & Triase (`/panel/verifikasi-triase`):** Operator Posko memeriksa laporan baru, mendeteksi potensi duplikasi, lalu memvalidasi menjadi `Incident` aktif atau mengaitkannya ke insiden yang sudah berjalan serta menetapkan urgensi final dan unit tujuan.
 4. **Persetujuan Berjenjang (`/panel/persetujuan`):** Kepala Unit (Tahap 1) menilai kelayakan/kapasitas unit dan menugaskan petugas; Pimpinan (Tahap 2) memberikan persetujuan lanjutan apabila diwajibkan matriks.
 5. **Pelaksanaan & Unggah Bukti (`/panel/tindak-lanjut`):** Petugas Lapangan mengklaim/memulai tugas pada papan Kanban, memperbarui progres atau kendala, lalu mengunggah bukti penyelesaian ke private storage (`VERIFICATION`).
@@ -58,44 +53,7 @@ Dokumentasi teknis lebih rinci tersedia pada [docs/business-workflow.md](docs/bu
 
 ## 6. Menjalankan Karya
 
-**Demo online:** buka https://ulin.b4its.cloud, pilih **Get Started**, lalu gunakan **Isi akun demo** di halaman Login.
-
-### Prasyarat Runtime
-- **PHP:** `^8.3` (teruji pada `PHP 8.4.29`) dan Composer
-- **Node.js & npm:** Node `v26.x` (untuk kompilasi aset Vite & Tailwind CSS 4)
-- **Database:** MySQL (atau Docker Compose yang telah tersedia di repository)
-
-### Langkah Instalasi & Menjalankan Secara Lokal
-
-1. **Kloning repository dan masuk ke direktori proyek:**
-   ```sh
-   git clone https://github.com/b4its/ulin.git
-   cd ulin
-   ```
-2. **Pasang dependensi PHP & JavaScript serta siapkan konfigurasi:**
-   ```sh
-   composer install
-   npm install
-   cp .env.example .env
-   php artisan key:generate
-   ```
-3. **Jalankan migrasi database, seeder simulasi demo, dan build aset:**
-   ```sh
-   php artisan migrate
-   php artisan db:seed --class=UlinDemoSeeder
-   npm run build
-   ```
-4. **Jalankan aplikasi dan scheduler (pengembangan lokal):**
-   ```sh
-   php artisan serve
-   # Opsional untuk uji scheduler SLA lokal:
-   php artisan ulin:process-sla
-   ```
-   *(Apabila menggunakan Docker lokal pada repository ini, jalankan kontainer lalu akses panel melalui port aplikasi yang terkonfigurasi.)*
-5. **Menjalankan pengujian otomatis:**
-   ```sh
-   php artisan test
-   ```
+**Demo online:** buka https://ulin.b4its.cloud, klik **Laporkan** untuk melapor tanpa login, atau **Masuk** lalu gunakan **Isi akun demo**.
 
 ## 7. Pengujian Fungsional
 
